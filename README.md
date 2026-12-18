@@ -3,6 +3,12 @@
 ## Overview
 An end-to-end Python and Streamlit project for analyzing Uber pickup records, exploring demand patterns, clustering locations, and forecasting hourly pickup demand.
 
+## Live Demo
+
+🚀 **Try the Uber Trip Analysis and Demand Prediction Application**
+
+[Click Here to Launch the Streamlit App](https://girish1105-uber-trip-analysis-app-ap6ted.streamlit.app/)
+
 ## Data Source
 The project uses Uber pickup records from the NYC TLC/Uber data repository. A commonly used source is **Uber Pickups in New York City** on Kaggle:
 
